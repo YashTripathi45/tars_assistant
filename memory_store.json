@@ -1,0 +1,54 @@
+{
+  "mode": "study",
+  "facts": [],
+  "history": [
+    {
+      "role": "user",
+      "content": "open taskmanager"
+    },
+    {
+      "role": "assistant",
+      "content": "Opening taskmanager."
+    },
+    {
+      "role": "user",
+      "content": "tars blooz"
+    },
+    {
+      "role": "assistant",
+      "content": "[Generated in terminal: ```\n  _____\n /      \\\n|  TARS  |\n \\      /\n  _____\n```...]"
+    },
+    {
+      "role": "user",
+      "content": "notes"
+    },
+    {
+      "role": "assistant",
+      "content": "[Generated in terminal: ```\nNotes\n--------\n\n* To Do List\n  + Grocery shopping\n  + Pay bills\n  + Call mother\n\n* Goals\n  + Learn a new programming...]"
+    },
+    {
+      "role": "user",
+      "content": "from my notes summarize the main definitions and key points from the PDF, citing the exact filename for each point"
+    },
+    {
+      "role": "assistant",
+      "content": "[RAG: I'm not able to access external files, but I can try to provide a summary based on the notes you provided.\n\nUnfortunatel...]"
+    },
+    {
+      "role": "user",
+      "content": "from my notes summarize the main definitions and key points from <Admit Card.pdf>"
+    },
+    {
+      "role": "assistant",
+      "content": "[RAG: I'm not aware of any information about a document named \"admit card.pdf\". I'm only aware of the provided C++ notes. If y...]"
+    },
+    {
+      "role": "user",
+      "content": "from my notes what details are in Admit Card.pdf"
+    },
+    {
+      "role": "assistant",
+      "content": "[RAG: I've accessed the filename \"hall-admit-card/view?id=132350a53c256c24b7ca879bd920cd5c9491dc691c8ca82b7…\". \n\nAccording to ...]"
+    }
+  ]
+}

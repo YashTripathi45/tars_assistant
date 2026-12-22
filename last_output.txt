@@ -1,0 +1,19 @@
+```
+Notes
+--------
+
+* To Do List
+  + Grocery shopping
+  + Pay bills
+  + Call mother
+
+* Goals
+  + Learn a new programming language
+  + Read 10 books this year
+  + Save $1000
+
+* Reminders
+  + Take medication at 7am
+  + Send birthday card to sister
+  + Call friend on Friday
+```

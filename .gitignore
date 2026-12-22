@@ -1,0 +1,21 @@
+﻿# Local RAG storage & personal notes/PDFs
+rag_db/
+notes/
+*.pdf
+
+# Python caches & virtual envs
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+build/
+dist/
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+.vscode/
+
+# Local secrets / logs
+*.env
+*.log
