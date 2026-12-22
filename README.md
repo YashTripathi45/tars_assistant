@@ -1,4 +1,4 @@
-# TARS — Local Voice & Text AI Assistant
+# TARS — Local Voice, Text and Code AI Assistant
 
 A local-first Python assistant built around Ollama with mode switching (`default` and `coding`), desktop/laptop controls, persistent memory, VS Code **Continue** support, and a ChromaDB RAG pipeline (`rag_store.py`) for querying `.md`, `.txt`, `.c`, `.cpp`, and `.pdf` files under strict single-model RAM limits (`OLLAMA_MAX_LOADED_MODELS=1`).
 
